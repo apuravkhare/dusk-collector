@@ -26,7 +26,7 @@ export default function About() {
 
         <p style={{ fontSize: 18, color: 'white' }}>
           Formed in 2024, in Seattle, WA. We&apos;re comprised of
-          Apurav (Guitars), Robby (Guitars), Jake (Bass), Sanchit (Drums), and Wynn (Vocals).
+          Apurav (Guitars), Robby (Guitars), Otto (Bass), Sanchit (Drums), and Wynn (Vocals).
         </p>
 
         <p style={{ fontSize: 18, color: 'white' }}>
